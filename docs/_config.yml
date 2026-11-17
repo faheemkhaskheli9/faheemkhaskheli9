@@ -1,0 +1,8 @@
+title: "AI Engineering Articles"
+description: "Engineering notes, research, and technical articles by Faheem Khaskheli."
+url: "https://faheemkhaskheli9.github.io"
+baseurl: "/faheemkhaskheli9"
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge

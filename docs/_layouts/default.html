@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="{{ page.description | default: site.description | escape }}">
+  <title>{{ page.title | default: site.title | escape }}</title>
+  {% if page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url | escape }}">{% else %}<link rel="canonical" href="{{ page.url | absolute_url }}">{% endif %}
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+  <style>
+  :root{font-family:Georgia,'Times New Roman',serif;color:#222;background:#fff}
+  *,*::before,*::after{box-sizing:border-box}
+  body{margin:0}
+  .wrap{max-width:770px;padding:30px 22px 90px;margin:auto}
+  nav{font:15px/1.4 system-ui,sans-serif;margin:0 0 56px}
+  nav a{text-decoration:none;color:#19754c}
+  article{font-size:20px;line-height:1.75;overflow-wrap:break-word}
+  h1,h2,h3{font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;line-height:1.25;letter-spacing:-.035em}
+  h1{font-size:clamp(34px,6vw,47px);margin:0 0 25px}
+  h2{font-size:clamp(25px,4vw,31px);margin:54px 0 18px}
+  h3{font-size:23px;margin:32px 0 12px}
+  p{margin:0 0 26px}
+  article>p:first-of-type{font:19px/1.55 system-ui,sans-serif;color:#555;margin-bottom:40px}
+  a{color:#176b49;text-underline-offset:3px}
+  li{margin:9px 0}
+  ul,ol{padding-left:29px;margin-bottom:26px}
+  pre{padding:17px 19px;white-space:pre;overflow-x:auto;-webkit-overflow-scrolling:touch;
+      background:#f6f8fa;border:1px solid #e5e7eb;border-radius:8px;
+      font:15px/1.55 ui-monospace,SFMono-Regular,Consolas,monospace;margin:27px 0 33px}
+  pre code{font:inherit;white-space:pre;overflow-wrap:normal}
+  code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:.9em}
+  .highlight{overflow-x:auto}
+  .highlight pre{overflow-x:auto}
+  blockquote{margin-left:0;border-left:3px solid #777;padding-left:20px;color:#555}
+  hr{border:0;border-top:1px solid #ddd;margin:48px 0}
+  footer{border-top:1px solid #ddd;padding-top:24px;margin-top:60px;font:14px/1.5 system-ui,sans-serif}
+  @media(max-width:550px){.wrap{padding:24px 16px 70px}article{font-size:19px}pre{font-size:13px;padding:14px}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <nav><a href="{{ '/' | relative_url }}">← All AI articles</a></nav>
+  <main><article>{{ content }}</article></main>
+  <footer>Faheem Khaskheli · <a href="https://github.com/faheemkhaskheli9">GitHub</a></footer>
+</div>
+</body>
+</html>
