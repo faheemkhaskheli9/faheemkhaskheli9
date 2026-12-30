@@ -1,84 +1,71 @@
 # Faim Khaskheli
 
-AI Engineer with 6+ years building and shipping production AI products: tool-calling LLM agents, RAG, real-time voice and LLM-as-a
-Judge evaluation, backed by deep-learning experience in vision and medical imaging. Currently delivering a clinical AI platform on
-OpenAI and Azure. Led AI delivery from prototype to production and mentored junior engineers
+AI Engineer with 6+ years building and shipping production AI products: tool-calling LLM agents, RAG, real-time voice and LLM-as-a-Judge
+evaluation, backed by deep-learning experience in vision and medical imaging. Currently delivering a clinical AI platform on
+OpenAI and Azure. Led AI delivery from prototype to production and mentored junior engineers.
 
 Open to ML/LLM engineering roles in the EU (eligible for EU Blue Card / Dutch HSM visa, open to relocation).
 
 ## Featured Projects
 
+### LLM Apps and Agents
+
 | Project | What it does |
 |---|---|
-| [ai-rfp-generator](https://github.com/faheemkhaskheli9/ai-rfp-generator) | Multi-stage LLM pipeline that turns RFP requirements into a structured, fact-checked response draft: document structure, fact extraction, section generation, validation and export. |
-| [pakistani-lawyer-ai](https://github.com/faheemkhaskheli9/pakistani-lawyer-ai) | Citation-grounded legal Q&A over Pakistani statutes and case law: chunking and embedding with sentence-transformers, retrieval, and answers that cite the section or judgment, behind a FastAPI layer. |
+| [ai-rfp-generator](https://github.com/faheemkhaskheli9/ai-rfp-generator) | Multi-stage LLM pipeline that turns RFP requirements into a structured, fact-checked response draft: outline, fact extraction, section generation, validation and Word export. |
 | [ai-email-agent](https://github.com/faheemkhaskheli9/ai-email-agent) | Email agent that classifies incoming mail, retrieves conversation history, drafts a reply and routes it for human approval before sending. |
+| [pakistani-lawyer-ai](https://github.com/faheemkhaskheli9/pakistani-lawyer-ai) | Citation-grounded legal Q&A demo over a small sample of Pakistani statutes: ingestion, retrieval, citation checks and a FastAPI layer, with a swappable LLM backend. |
+| [ProofSentry](https://github.com/faheemkhaskheli9/ProofSentry) | Fraud-prevention app that checks suspicious messages, links and screenshots and explains the evidence, in English, Urdu and Roman Urdu. Next.js, FastAPI and PostgreSQL MVP. |
 | [Customer-Support-LLM](https://github.com/faheemkhaskheli9/Customer-Support-LLM) | Nine-module course and Django app for building a trustworthy customer-support assistant, from LLM basics and RAG through evaluation and deployment. |
-| [Local-AI-Ops](https://github.com/faheemkhaskheli9/Local-AI-Ops) | Python toolbox that moves repeatable work off paid LLMs: cached, deterministic local Ollama and Claude calls, text compaction to a token budget, and document-to-text conversion. |
-| [Evolutions](https://github.com/faheemkhaskheli9/Evolutions) | Biological evolution simulator: a Rust engine with a scientific validation suite, compiled to WebAssembly and shown in a React and three.js 3D world. |
-| [Brain-Tumor-Segmentation](https://github.com/faheemkhaskheli9/Brain-Tumor-Segmentation) | U-Net with a ResNet backbone that segments breast tumors and labels them benign or malignant. |
+| [Local-AI-Ops](https://github.com/faheemkhaskheli9/Local-AI-Ops) | Python toolbox that moves repeatable work off paid LLMs: cached, deterministic LLM calls, text compaction to a token budget, and document-to-text conversion. |
 
-More projects are in my [other repositories](https://github.com/faheemkhaskheli9?tab=repositories).
+### AI Evaluation and Benchmarks
+
+| Project | What it does |
+|---|---|
+| [Sindhi-AgentBench](https://github.com/faheemkhaskheli9/Sindhi-AgentBench) | Research harness that tests whether tool-using LLM agents complete simulated tasks in Sindhi, Roman Sindhi, Urdu and English, using stateful mock tools. |
+| [EdgeAI-CostBench](https://github.com/faheemkhaskheli9/EdgeAI-CostBench) | CLI that benchmarks ONNX model latency, throughput and memory on CPU and GPU devices, with estimated energy and ownership costs. |
+
+### Medical AI
+
+| Project | What it does |
+|---|---|
+| [Medical-AI-Reliability](https://github.com/faheemkhaskheli9/Medical-AI-Reliability) | Measures calibration, distribution shift and selective prediction for medical AI models. Synthetic-data pilots so far. |
+| [Explainable-Medical-AI](https://github.com/faheemkhaskheli9/Explainable-Medical-AI) | Tests how faithful explanations such as Grad-CAM, Integrated Gradients and Shapley values are to the model. Synthetic-data pilots so far. |
+| [Quantitative-Medical-Imaging](https://github.com/faheemkhaskheli9/Quantitative-Medical-Imaging) | Geometry-aware 2D and 3D segmentation with volume and surface-distance measurements in physical units, tested on digital phantoms. |
+| [Brain-Tumor-Segmentation](https://github.com/faheemkhaskheli9/Brain-Tumor-Segmentation) | U-Net with a ResNet backbone that segments breast tumors and labels them benign or malignant. |
+| [3d_augmentation](https://github.com/faheemkhaskheli9/3d_augmentation) | Augmentation helpers for 3D volumes such as CT and MRI scans and their landmarks. |
+
+### Software and Simulation
+
+| Project | What it does |
+|---|---|
+| [Hospital-OS](https://github.com/faheemkhaskheli9/Hospital-OS) | Multi-hospital management system in Django and PostgreSQL: patients, OPD, IPD, lab, pharmacy and billing, with each hospital's data isolated and access audited. |
+| [Python-manager](https://github.com/faheemkhaskheli9/Python-manager) | Cross-platform desktop app for managing Python versions, virtual environments and packages. |
+| [Evolutions](https://github.com/faheemkhaskheli9/Evolutions) | Biological evolution simulator: a Rust engine with a scientific validation suite, compiled to WebAssembly and shown in a React and three.js 3D world. |
+
+## Writing and Knowledge Bases
+
+- [Articles](https://github.com/faheemkhaskheli9/Articles): AI engineering articles, most with runnable example projects.
+- [KnowledgeBase](https://github.com/faheemkhaskheli9/KnowledgeBase): directory of my public knowledge bases on AI, computer science, medicine, engineering and more.
+- [AI-Research](https://github.com/faheemkhaskheli9/AI-Research): source-linked research notes on reliable agents, reasoning and multilingual voice AI.
+
+More projects are in my [public repositories](https://github.com/faheemkhaskheli9?tab=repositories&type=public).
 
 ## Skills
-### Languages
-- Python
-- SQL
-- C++
-- JavaScript
-### Machine Learning & Deep Learning
-- PyTorch
-- TensorFlow
-- Keras
-- Scikit-Learn
-- OpenCV
-- YOLO (Ultralytics)
-- TensorFlow Serving
-- TorchServe
-- NVIDIA Triton Inference Server
-### Large Language Models
-- OpenAI API, Realtime API and Agents SDK
-- Tool calling, MCP, LLM-as-a-Judge evals
-- LangChain
-- LlamaIndex
-- Hugging Face Transformers
-- LiveKit
-- RAG with FAISS, pgvector and Pinecone
-- LoRA, QLoRA, PEFT
-- DeepSpeed
-- Ollama
-### DevOps & MLOps
-- Docker
-- Git
-- DVC (Data Version Control)
-- MLflow
-- Airflow
-- Optuna
-### Data Science
-- Pandas
-- NumPy
-- Dask
-### Backend
-- Kafka
-- asyncio
-### API & Web Development
-- FastAPI
-- Django and DRF (Django REST Framework)
-- Flask
-- Streamlit
-- HTML, CSS
-### Databases
-- MySQL
-- SQLite
-- PostgreSQL
-- MongoDB
-### Web Scraping
-- BeautifulSoup
-- Selenium
-### Cloud
-- AWS
-- Azure
-- GCP
+
+| Area | Tools |
+|---|---|
+| Languages | Python, SQL, C++, JavaScript |
+| Machine Learning & Deep Learning | PyTorch, TensorFlow, Keras, Scikit-Learn, OpenCV, YOLO (Ultralytics), TensorFlow Serving, TorchServe, NVIDIA Triton Inference Server |
+| Large Language Models | OpenAI API, Realtime API and Agents SDK, Tool calling, MCP, LLM-as-a-Judge evals, LangChain, LlamaIndex, Hugging Face Transformers, LiveKit, RAG with FAISS, pgvector and Pinecone, LoRA, QLoRA, PEFT, DeepSpeed, Ollama |
+| DevOps & MLOps | Docker, Git, DVC (Data Version Control), MLflow, Airflow, Optuna |
+| Data Science | Pandas, NumPy, Dask |
+| Backend | Kafka, asyncio |
+| API & Web Development | FastAPI, Django and DRF (Django REST Framework), Flask, Streamlit, HTML, CSS |
+| Databases | MySQL, SQLite, PostgreSQL, MongoDB |
+| Web Scraping | BeautifulSoup, Selenium |
+| Cloud | AWS, Azure, GCP |
 
 ## Certification
 [View credential](https://www.credential.net/384193e5-12b2-4142-9329-fa6d878e6537#gs.sf64l1)
@@ -118,7 +105,7 @@ Developed an application that analyzes classroom videos and identifies teacher a
 Face recognition, pneumonia detection from X-rays, vehicle and license plate detection, custom-trained OCR, skin disease recognition, and credit card fraud detection.
 
 ### Quora Insincere Question Classification
-Classified questions as genuine or not using a dataset provided by Quora by training a deep learning model to determine if questions are sincere or insincere.
+Classified questions as genuine or not using a dataset provided by Quora by training a deep learning model to determine if questions are sincere or insincere. Code: [quora-insincere-classification](https://github.com/faheemkhaskheli9/quora-insincere-classification).
 
 ### Stock Price Change Prediction
 Built models that predict price changes, including the direction of price movement, to reduce losses during trading.
