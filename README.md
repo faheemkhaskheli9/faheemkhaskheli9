@@ -1,4 +1,4 @@
-# Faim Khaskheli
+# Fahim Khaskheli
 
 AI Engineer with 6+ years building and shipping production AI products: tool-calling LLM agents, RAG, real-time voice and LLM-as-a-Judge
 evaluation, backed by deep-learning experience in vision and medical imaging. Currently delivering a clinical AI platform on
@@ -78,7 +78,7 @@ Built and led a real-time voice-to-voice medical chatbot on the OpenAI Realtime 
 Implemented a video analytics solution using object detection, segmentation, and tracking to monitor customers entering a store, count customers near specific locations, generate heatmaps of visited locations, and track cashier presence at the counter and how long it was left empty.
 
 ### RAG Question Answering and Private GPT
-Built Retrieval-Augmented Generation (RAG) systems with LangChain on open-source LLMs that answer user queries about an organization's own data. One version used Ollama 25B with Weaviate as the vector database to retrieve relevant client data and generate context-aware answers.
+Built Retrieval-Augmented Generation (RAG) systems with LangChain on open-source LLMs that answer user queries about an organization's own data. One version used Mistral Small 24B, served with Ollama, with Weaviate as the vector database to retrieve relevant client data and generate context-aware answers.
 
 ### Voice Virtual Assistant
 I developed VoiceRAG, a voice-based chatbot using speech recognition, text-to-speech, and RAG with the Mistral LLM. Users can have natural, real-time conversations and ask questions about company data, making it suitable for virtual assistants, business intelligence, and customer support.
